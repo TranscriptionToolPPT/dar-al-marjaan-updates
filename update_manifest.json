@@ -1,6 +1,6 @@
 {
-  "version": "1.1.24",
-  "url": "https://github.com/TranscriptionToolPPT/dar-al-marjaan-updates/releases/download/v1.1.24/DarAlMarjaan_WordCountPrice_Update_1.1.24.zip",
-  "sha256": "2d2a9c0f23b42244dd6ce7123466d999e5cc6f97e8a1773baffe87925c9c0bbe",
-  "notes": "Corrects batch pricing pages by dividing the combined word total by 200 and rounding up once, with matching rate, total price, and Excel export."
+  "version": "1.1.25",
+  "url": "https://github.com/TranscriptionToolPPT/dar-al-marjaan-updates/releases/download/v1.1.25/DarAlMarjaan_WordCountPrice_Update_1.1.25.zip",
+  "sha256": "1b576ca71cc54baff2a7350581f0eae6795879fbdb4d9d8ac820ca7e37e99e87",
+  "notes": "Counting now uses the same engine as Word Count Business, so the same file gives the same word count and status. Screens, pricing and everything else stay the same."
 }
